@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Result</h2>
+
+<p>Score: <span id="score"></span></p>
+<p>Total Questions: <span id="total"></span></p>
+
+<script>
+document.getElementById("score").innerText = localStorage.getItem("score");
+document.getElementById("total").innerText = localStorage.getItem("total");
+</script>
+
+</body>
+</html>

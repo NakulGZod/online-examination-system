@@ -1,0 +1,11 @@
+# Backend
+Quiz Application Backend/target/
+Quiz Application Backend/.idea/
+Quiz Application Backend/*.iml
+
+# Frontend (if any future node usage)
+Quiz Application Frontend/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
